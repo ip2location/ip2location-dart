@@ -1,3 +1,12 @@
+## 8.1.1
+
+**Released on:** 2026-08-05
+
+- Updated the `csv` dependency to version 8.
+- Raised the minimum supported Dart SDK version to 3.10.0.
+- Updated internal CSV parsing for compatibility with `csv` 8.
+- No changes to the public IP2Location API.
+
 ## 8.1.0
 
 **Released on:** 2025-09-09

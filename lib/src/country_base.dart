@@ -1,5 +1,5 @@
 import 'dart:io' show File;
-import 'package:csv/csv.dart' show CsvToListConverter;
+import 'package:csv/csv.dart' show csv;
 
 /// Reads the IP2Location Country Information CSV file and returns the country information.
 ///
@@ -23,7 +23,7 @@ class Country {
       throw Exception('Unable to read $csvFile.');
     }
 
-    final rows = const CsvToListConverter().convert(contents);
+    final rows = csv.decode(contents);
 
     if (rows.isEmpty) {
       throw Exception('Invalid country information CSV file.');

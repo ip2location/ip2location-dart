@@ -1,5 +1,5 @@
 import 'dart:io';
-import 'package:csv/csv.dart';
+import 'package:csv/csv.dart' show csv;
 
 /// Parses the IP2Location ISO 3166-2 Subdivision Code CSV file and returns the region code.
 ///
@@ -24,7 +24,7 @@ class Region {
     }
 
     // Auto-detects EOL.
-    final rows = const CsvToListConverter().convert(contents);
+    final rows = csv.decode(contents);
 
     if (rows.isEmpty) {
       throw Exception('Invalid region information CSV file.');
